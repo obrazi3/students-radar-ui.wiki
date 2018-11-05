@@ -1,4 +1,3 @@
-`
 <div class='cards-wrapper'>
     <mat-card>
       <mat-card-title>Card Title 1</mat-card-title>
@@ -31,4 +30,3 @@
       </mat-card-footer>
     </mat-card>
   </div>
-`
